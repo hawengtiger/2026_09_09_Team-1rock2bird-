@@ -21192,7 +21192,7 @@ MonoBehaviour:
   fadeTime: 1.5
   seungStartObject: {fileID: 0}
   gyeolStartObject: {fileID: 0}
-  pickupSFX: {fileID: 0}
+  pickupSFX: {fileID: 8300000, guid: f900ab9e540f5864f80b4b1c9571de2e, type: 3}
   pickupVolume: 1
 --- !u!1 &1322109895
 GameObject:
@@ -21508,7 +21508,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: daf947af48c6ef848be26dafd21c0139, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IntroPhotoEvent
-  startReady: 1
+  startReady: 0
   photo: {fileID: 586452339}
   centerSlot: {fileID: 1288805973}
   cornerSlot: {fileID: 2010802807}
