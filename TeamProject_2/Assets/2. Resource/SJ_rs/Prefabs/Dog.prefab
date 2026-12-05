@@ -129,7 +129,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogMove
   isMoving: 0
   moveSpeed: 3
-  ReachPoint: {fileID: 0}
+  reachPointsList: []
   stopDistance: 0
   animator: {fileID: 2819082902346106960}
   spriteRenderer: {fileID: 8197580884094772370}
+  pivo: {fileID: 0}

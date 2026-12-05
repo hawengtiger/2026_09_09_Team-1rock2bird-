@@ -12,7 +12,7 @@ public class LoadingSceneController : MonoBehaviour
 
     [Header("프로그레스 바")]
     [SerializeField]
-    Image progressBar;
+    Slider progressBar;
 
     /// <summary>
     /// === | 비동기씬 로딩 | ===
@@ -45,14 +45,14 @@ public class LoadingSceneController : MonoBehaviour
 
             if (op.progress < 0.9f)     // 90퍼는 실제 로딩에 맞춰서 채워짐.
             {
-                progressBar.fillAmount = op.progress; // 로딩 진행 상태 표시
+                progressBar.value = op.progress; // 로딩 진행 상태 표시
             }
             else        // 나머지 10퍼는 1초만에 바로 처리. (페이크 로딩을 넣는이유는 씬이 생각보다 빨리 로드 되면 내가 전달하고자 하는 앱/게임의 Tip을 사용자가 못보고 지나칠 수 있기 때문에.)
             {
                 timer += Time.unscaledDeltaTime;
-                progressBar.fillAmount = Mathf.Lerp(0.9f, 1f, timer); // 0.9 이상에서 부드럽게 증가
+                progressBar.value = Mathf.Lerp(0.9f, 1f, timer); // 0.9 이상에서 부드럽게 증가
 
-                if (progressBar.fillAmount >= 1f)   // 100%가 채워지면.
+                if (progressBar.value >= 1f)   // 100%가 채워지면.
                 {
                     op.allowSceneActivation = true; // 씬 활성화
                     yield break; // 코루틴 종료
